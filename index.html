@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículo Maria Luiza Dias</title>
+
+    <style>
+      /* Reset de margens para eliminar o espaço em branco no topo */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        color: #333;
+        line-height: 1.4;
+        background-color: #fff;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px; /* Margem interna equilibrada */
+      }
+
+      /* HEADER COM FLEXBOX: Foto e Texto lado a lado */
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        border-bottom: 2px solid #004a8d;
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+      }
+
+      .header-info {
+        flex: 1; /* Ocupa o espaço restante */
+      }
+
+      h1 {
+        color: #004a8d;
+        font-size: 26px;
+        text-transform: uppercase;
+        margin-bottom: 5px;
+      }
+
+      .contact {
+        font-size: 13px;
+        color: #555;
+      }
+
+      /* FOTO AJUSTADA: Sem sobreposição */
+      .foto-perfil {
+        width: 130px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid #004a8d;
+        margin-left: 20px; /* Afasta do texto */
+        flex-shrink: 0; /* Impede a foto de espremer */
+      }
+
+      /* SEÇÕES */
+      .section-title {
+        font-size: 15px;
+        font-weight: bold;
+        color: #004a8d;
+        text-transform: uppercase;
+        margin-top: 15px;
+        margin-bottom: 8px;
+        border-left: 4px solid #004a8d;
+        padding-left: 10px;
+      }
+
+      .item {
+        margin-bottom: 12px;
+      }
+
+      .item-header {
+        display: flex;
+        justify-content: space-between;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      .company {
+        font-style: italic;
+        color: #555;
+        font-size: 14px;
+      }
+
+      .sub-item {
+        margin-top: 4px;
+        font-weight: bold;
+        font-size: 13px;
+        color: #333;
+      }
+
+      ul {
+        margin: 5px 0 5px 18px;
+        padding: 0;
+        list-style-type: square;
+      }
+
+      li {
+        font-size: 13px;
+        margin-bottom: 2px;
+      }
+
+      /* GRID DO RODAPÉ */
+      .footer-grid {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        gap: 20px;
+      }
+
+      .footer-col {
+        width: 50%;
+      }
+
+      p {
+        font-size: 13px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="header-info">
+          <h1>Maria Luiza Dias</h1>
+          <div class="contact">
+            27 anos | Tubarão - SC<br />
+            +55 48 99663-6085 | mluizadias13@gmail.com
+          </div>
+        </div>
+
+        <img
+          src="WhatsApp Image 2026-04-23 at 13.03.07.jpeg"
+          class="foto-perfil"
+          alt="Foto de Perfil"
+        />
+      </div>
+
+      <div class="section-title">Perfil Profissional</div>
+      <p>
+        Profissional com sólida experiência em liderança de loja, vendas e
+        logística. Especialista em gestão de equipes, treinamento de
+        funcionários e organização estratégica de layout. Focada em resultados,
+        metas e excelência no atendimento ao cliente.
+      </p>
+
+      <div class="section-title">Experiência Profissional</div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>LOJAS MILIUM</span>
+          <span>2021 – 2026</span>
+        </div>
+        <div class="sub-item">Chefe de Loja</div>
+        <ul>
+          <li>
+            Gestão de equipes, treinamento de vendas e resolução de problemas.
+          </li>
+          <li>Controle de estoque, layout e prevenção de perdas.</li>
+        </ul>
+        <div class="sub-item">Vendedora / Assistente / Caixa</div>
+        <ul>
+          <li>
+            Atendimento ao cliente, metas de vendas e organização do caixa.
+          </li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>GRADE SOLUÇÕES (AMBEV)</span>
+          <span>2020 – 2021</span>
+        </div>
+        <div class="company">Repositora de Mercadorias</div>
+        <ul>
+          <li>
+            Reposição de produtos e controle de validade do mix de produtos
+            Ambev.
+          </li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>POTENZA / LIDERANÇA (CORREIOS)</span>
+          <span>2019 – 2020</span>
+        </div>
+        <div class="company">Auxiliar Operacional</div>
+        <ul>
+          <li>Separação de encomendas por região e CEP (PAC/SEDEX).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span>FLEX CONTACT CENTER</span>
+          <span>2014</span>
+        </div>
+        <div class="company">Telemarketing</div>
+        <ul>
+          <li>Venda ativa de cartões de crédito e atendimento ao cliente.</li>
+        </ul>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="section-title" style="margin-top: 0">Formação</div>
+          <p>
+            <strong>Ensino Médio:</strong> Instituto Estadual de Educação
+            (2013).
+          </p>
+          <p><strong>Técnico:</strong> Massoterapia (Senac - 2015).</p>
+          <p><strong>Informática:</strong> Office, Photoshop e Corel.</p>
+        </div>
+
+        <div class="footer-col">
+          <div class="section-title" style="margin-top: 0">Habilidades</div>
+          <p>
+            Liderança • Vendas • Gestão de Estoque • Organização • Proatividade
+            • Inglês Básico
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
